@@ -21,7 +21,7 @@ Example
 ```javascript
 // Inside the Terminal
 eval $(minikube docker-env)
-// Inside /backend directory 
+// Inside /backend
 docker build . -t backend-core:development
 // In core.yaml
 .
