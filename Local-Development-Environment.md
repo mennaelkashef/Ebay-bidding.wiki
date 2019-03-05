@@ -1,4 +1,4 @@
-### Minikube
+# Minikube
 1. Install Minikube: https://kubernetes.io/docs/tasks/tools/install-minikube/
 2. Run Minikube using `minikube start` If you want to change the VM driver add the appropriate --vm-driver=xxx flag to `minikube start`. Check the available options here https://kubernetes.io/docs/setup/minikube/#quickstart
 3. In order to be able to run at most three services with all their dependencies authentication, mysql, redis, elasticsearch etc. 4GB of memory is needed to be allocated to minikube. For vitualBox run `VBoxManage modifyvm minikube --memory 4096`. To make sure that the memory was allocated successfully you can check vm info by running `VBoxManage showvminfo minikube`. For more commands, check https://www.virtualbox.org/manual/ch08.html#vboxmanage-cmd-overview.
