@@ -19,7 +19,6 @@ sudo sysctl -w vm.max_map_count=262144
 
 Example
 ```javascript
-// Inside the Terminal
 eval $(minikube docker-env)
 // Inside /backend
 docker build . -t backend-core:development
