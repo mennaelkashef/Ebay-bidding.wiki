@@ -17,9 +17,12 @@ sudo sysctl -w vm.max_map_count=262144
 2. run `docker build . -t IMAGE_NAME:IMAGE_TAG` inside the service you want to build.
 3. In the service's deployment file replace IMAGE_NAME:IMAGE_TAG with the IMAGE_NAME:IMAGE_TAG you've chosen 
 
-**Example (Core)**
-```javascript
+### Example (Core)
+```bash
 eval $(minikube docker-env)
+```
+
+```
 // Inside /backend
 docker build . -t backend-core:development
 // In core.yaml
