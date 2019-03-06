@@ -22,8 +22,9 @@ sudo sysctl -w vm.max_map_count=262144
 $ eval $(minikube docker-env)
 ```
 
+Inside backend dir
 ```bash
-backend $ docker build . -t backend-core:development
+$ docker build . -t backend-core:development
 ```
 
 core.yaml
