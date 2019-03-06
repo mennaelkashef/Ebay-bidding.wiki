@@ -23,8 +23,7 @@ $ eval $(minikube docker-env)
 ```
 
 ```bash
-// Inside /backend
-$ docker build . -t backend-core:development
+backend $ docker build . -t backend-core:development
 ```
 
 core.yaml
