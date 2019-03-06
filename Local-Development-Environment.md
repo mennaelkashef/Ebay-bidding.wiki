@@ -19,13 +19,16 @@ sudo sysctl -w vm.max_map_count=262144
 
 ### Example (Core)
 ```bash
-eval $(minikube docker-env)
+$ eval $(minikube docker-env)
 ```
 
-```
+```bash
 // Inside /backend
-docker build . -t backend-core:development
-// In core.yaml
+$ docker build . -t backend-core:development
+```
+
+core.yaml
+```yaml
 .
 .
 image: backend-core:development
